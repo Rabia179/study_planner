@@ -1,4 +1,6 @@
 # study_planner
+<img width="720" height="1600" alt="WhatsApp Image 2026-08-16 at 9 58 19 AM" src="https://github.com/user-attachments/assets/384b0303-5ff5-4d65-837e-9256abf55ea7" />
+
 
 A new Flutter project.
 
